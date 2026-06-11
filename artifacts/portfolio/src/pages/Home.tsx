@@ -121,7 +121,7 @@ const BOT_CATEGORIES = [
 
 const PROJECTS = [
   {
-    title: "Lyra Music Bot (×2)",
+    title: "Music Bot (×2)",
     server: "Giveaway Hangout",
     desc: "Two separate music bots so the server never runs out of audio capacity. Both stream from YouTube, Spotify and SoundCloud with full button controls.",
     tags: [

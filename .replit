@@ -30,3 +30,8 @@ externalPort = 80
 [[ports]]
 localPort = 21113
 externalPort = 3000
+
+[userenv]
+
+[userenv.shared]
+VITE_DISCORD_WEBHOOK_URL = "https://discordapp.com/api/webhooks/1514464955741769759/ml4TdenMiQQMjxSSJminx5hI7Qylp_i9Fx8tDur9d4E8bQhcZtZyPTFjnVbANGJJHKDL"

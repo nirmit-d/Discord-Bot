@@ -163,7 +163,7 @@ const PRICING_PLANS = [
       "Weekly renewal",
       "Supports all bot types",
     ],
-    payments: ["Robux"],
+    payments: ["Robux", "UPI"],
   },
 ];
 
@@ -674,8 +674,7 @@ const Pricing = () => (
             after your requirements are confirmed.
           </p>
           <p>
-            <span className="text-green-400">UPI</span> — available for Bot Files
-            delivery. UPI ID shared after the bot is ready for handoff.
+            <span className="text-green-400">UPI</span> — available for both Bot Files and Hosted Bot. UPI ID shared after the bot is ready for handoff.
           </p>
           <p>
             <span className="text-muted-foreground/60">
@@ -915,7 +914,7 @@ const RequestBot = () => {
                       Preferred payment <span className="text-primary">*</span>
                     </label>
                     <div className="flex flex-col gap-2">
-                      {["Robux", "UPI (Bot Files only)"].map((opt) => (
+                      {["Robux", "UPI"].map((opt) => (
                         <button
                           type="button"
                           key={opt}
